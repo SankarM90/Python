@@ -1,0 +1,63 @@
+1)Banking Application
+Get amount from user
+Check amount > 0
+Else check amount < 0
+Otherwise amount is 0
+Display result
+
+2)Digital Locker
+Get passcode from user
+Extract each digit
+Add digits together
+Display total sum
+
+3)Mobile Payment App
+Get transaction ID
+Reverse the digits
+Display reversed number
+
+4)Secure Login System
+Get user ID
+Check whether it is divisible by numbers other than 1 and itself
+If divisible → Not Prime
+Otherwise → Prime
+Display result
+
+5)Scientist - Factorial Using Recursion
+Get a number from the user
+Check the base condition (0 or 1)
+Otherwise multiply the number with factorial of previous number
+Display the factorial
+
+6)Lottery System - Armstrong Number
+Get a number from the user
+Find the sum of each digit raised to the power of total digits
+Compare the sum with the original number
+If both are equal, it is an Armstrong Number
+Display the result
+
+7)Password Manager - Swap First and Last Characters
+Get the password string
+Store the first and last characters
+Swap their positions
+Display the modified password
+
+8)Networking Application - Decimal to Binary
+Get a decimal number
+Convert the number into binary format
+Display the binary value
+
+9)Text Processing Tool - Longest Word
+Get a sentence from the user
+Split the sentence into words
+Compare the length of each word
+Find the longest word
+Display the result
+
+10)Plagiarism Detection Tool - Anagram Check
+Get two strings from the user
+Arrange the characters of both strings in order
+Compare the strings
+If both are equal, they are Anagrams
+Otherwise, they are not Anagrams
+Display the result
